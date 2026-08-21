@@ -1,0 +1,38 @@
+{
+  "version": "v1.0.0",
+  "entity": {
+    "type": "individual",
+    "role": "contributor",
+    "name": "Aaishwarya Mishra",
+    "email": "aaishwarymishra@gmail.com",
+    "description": "I am working on adding MLX support to `array-api-compat` by fixing compatibility issues upstream in MLX where possible. I also contribute to PyTorch Ignite as a Core Collaborator. This fellowship would help me spend more consistent time contributing to open-source ML projects, learning from maintainers, and improving my skills as an open-source developer.",
+    "webpageUrl": {
+      "url": "https://github.com/aaishwarymishra"
+    }
+  },
+  "projects": [],
+  "funding": {
+    "channels": [
+      {
+        "guid": "UPI",
+        "type": "payment-provider",
+        "address": "aaishwarymishra@oksbi"
+      }
+    ],
+    "plans": [
+      {
+        "guid": "ml-oss-fellowship",
+        "status": "active",
+        "name": "Open Source ML Contributions",
+        "description": "I am working on adding MLX support to array-api-compat by fixing compatibility issues upstream in MLX where possible. I also contribute to PyTorch Ignite as a Core Collaborator. This fellowship would help me spend more consistent time contributing to open-source ML projects.",
+        "amount": 74999.96,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "UPI"
+        ]
+      }
+    ],
+    "history": []
+  }
+}
