@@ -5,18 +5,60 @@
     "role": "contributor",
     "name": "Aaishwarya Mishra",
     "email": "aaishwarymishra@gmail.com",
+    "phone": "",
     "description": "I am working on adding MLX support to `array-api-compat` by fixing compatibility issues upstream in MLX where possible. I also contribute to PyTorch Ignite as a Core Collaborator. This fellowship would help me spend more consistent time contributing to open-source ML projects, learning from maintainers, and improving my skills as an open-source developer.",
     "webpageUrl": {
       "url": "https://github.com/aaishwarymishra"
     }
   },
-  "projects": [],
+  "projects": [
+    {
+      "guid": "array-api-compat",
+      "name": "array-api-compat",
+      "description": "Adding Apple MLX support to array-api-compat and addressing upstream compatibility fixes.",
+      "webpageUrl": {
+        "url": "https://github.com/data-apis/array-api-compat"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/data-apis/array-api-compat"
+      },
+      "licenses": [
+        "MIT"
+      ],
+      "tags": [
+        "array-api",
+        "mlx",
+        "python",
+        "interoperability"
+      ]
+    },
+    {
+      "guid": "pytorch-ignite",
+      "name": "PyTorch-Ignite",
+      "description": "High-level library to help with training and evaluating neural networks in PyTorch flexibly and transparently.",
+      "webpageUrl": {
+        "url": "https://pytorch-ignite.ai"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/pytorch/ignite"
+      },
+      "licenses": [
+        "BSD 3-Clause"
+      ],
+      "tags": [
+        "pytorch",
+        "deep-learning",
+        "training-framework"
+      ]
+    }
+  ],
   "funding": {
     "channels": [
       {
-        "guid": "UPI",
+        "guid": "upi",
         "type": "payment-provider",
-        "address": "aaishwarymishra@oksbi"
+        "address": "aaishwarymishra@oksbi",
+        "description": ""
       }
     ],
     "plans": [
@@ -29,7 +71,7 @@
         "currency": "INR",
         "frequency": "one-time",
         "channels": [
-          "UPI"
+          "upi"
         ]
       }
     ],
