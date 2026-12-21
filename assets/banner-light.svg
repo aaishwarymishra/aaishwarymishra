@@ -115,9 +115,9 @@
     <rect x="805" y="0" width="8" height="3" fill="#FF003C"/>
 
     <!-- Top hairline divider -->
-    <line x1="184" y1="24.5" x2="556" y2="24.5" stroke="#cbcec7" stroke-width="0.8"/>
+    <line x1="184" y1="24.5" x2="598" y2="24.5" stroke="#cbcec7" stroke-width="0.8"/>
     <line x1="184" y1="24.5" x2="216" y2="24.5" stroke="#111317" stroke-opacity="0.75" stroke-width="1"/>
-    <circle cx="562" cy="24.5" r="1.4" fill="#007E8F"/>
+    <circle cx="604" cy="24.5" r="1.4" fill="#007E8F"/>
   </g>
 
   <!-- Crisp chamfered border -->
@@ -128,7 +128,7 @@
   <g font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace" font-size="9" letter-spacing="1.3">
     <rect x="34" y="21.5" width="5" height="5" fill="#111317"/>
     <text x="46" y="27.5" fill="#525a63">BLANKY // <tspan fill="#111317" font-weight="700">20.77</tspan></text>
-    <text x="826" y="27.5" fill="#525a63" text-anchor="end">PYTORCH-IGNITE · MLX · 0x4D4C</text>
+    <text x="826" y="27.5" fill="#525a63" text-anchor="end">KIROSHI MK.III · 0x4D4C</text>
   </g>
 
   <!-- Outlined DIN Condensed Bold display name -->
