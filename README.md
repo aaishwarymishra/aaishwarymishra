@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Aaishwarya Mishra — training infra, compilers & gpu kernels." src="./assets/banner-dark.svg" width="100%" />
+  <img alt="Aaishwarya Mishra — ml systems & training infra." src="./assets/banner-dark.svg" width="100%" />
 </picture>
 
 <br/>
 
-mostly training infra, compilers &amp; coding agents — [`ignite`](https://github.com/pytorch/ignite), [`trainite`](https://github.com/pytorch-ignite/trainite), [`mlx`](https://github.com/ml-explore/mlx).
+working on training infra, coding agents &amp; framework internals — [`ignite`](https://github.com/pytorch/ignite), [`trainite`](https://github.com/pytorch-ignite/trainite), [`mlx`](https://github.com/ml-explore/mlx).
 
 <p>
   <a href="mailto:aaishwarymishra@gmail.com">email</a> &nbsp;/&nbsp;
