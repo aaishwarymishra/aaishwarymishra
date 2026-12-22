@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 168" width="860" height="168" role="img" aria-label="Aaishwarya Mishra — ml systems, training infra and coding agents">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 168" width="860" height="168" role="img" aria-label="Aaishwarya Mishra — ml systems and training infra">
   <defs>
     <!-- Crisp overcast industrial off-white panel -->
     <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -149,7 +149,7 @@
   <line x1="99" y1="109.2" x2="310" y2="109.2" stroke="#c8cbc4" stroke-width="0.8"/>
 
   <!-- Tagline (pure craft, zero corporate job title) -->
-  <text x="35" y="131" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.35" fill="#3f4750">ml systems, training infra &amp; coding agents.</text>
+  <text x="35" y="131" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace" font-size="12.5" letter-spacing="0.35" fill="#3f4750">ml systems &amp; training infra.</text>
 
   <!-- Bottom micro handle -->
   <text x="35" y="153" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace" font-size="8.2" letter-spacing="1.5" fill="#6f7780">GITHUB.COM/AAISHWARYMISHRA</text>
