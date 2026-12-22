@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 28" width="90" height="28" role="img" aria-label="EMAIL">
+  <path d="M 7,0.75 L 89.25,0.75 L 89.25,21 L 83,27.25 L 0.75,27.25 L 0.75,7 Z" fill="#0c1016" stroke="#283545" stroke-width="1"/>
+  <!-- Top-left corner highlight tick -->
+  <line x1="0.75" y1="7" x2="7" y2="0.75" stroke="#FCEE0A" stroke-width="1.3"/>
+  <!-- Left vertical micro bar -->
+  <rect x="0.75" y="10" width="2.2" height="11" fill="#FCEE0A"/>
+  <!-- Bottom-right chamfer slash -->
+  <path d="M 79,27.25 L 89.25,17 L 89.25,21 L 83,27.25 Z" fill="#FCEE0A"/>
+  <!-- Subtle top right indicator tick -->
+  <rect x="76" y="0.75" width="7" height="1.6" fill="#00F0FF" fill-opacity="0.85"/>
+  
+  <g transform="translate(13, 8.5)" fill="none" stroke="#00F0FF" stroke-width="1.3" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="0" y="0" width="13" height="10"/>
+    <polyline points="0,0.8 6.5,6 13,0.8"/>
+  </g>
+  <text x="34" y="17.8" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.6" fill="#e6edf3">EMAIL</text>
+</svg>
