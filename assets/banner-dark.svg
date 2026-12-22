@@ -8,14 +8,14 @@
     </linearGradient>
 
     <!-- Calm midnight horizon haze -->
-    <radialGradient id="city-glow-c" cx="78%" cy="46%" r="34%">
-      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.10"/>
-      <stop offset="60%" stop-color="#00F0FF" stop-opacity="0.025"/>
+    <radialGradient id="city-glow-c" cx="78%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#00F0FF" stop-opacity="0.04"/>
       <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="city-glow-y" cx="68%" cy="78%" r="26%">
-      <stop offset="0%" stop-color="#FCEE0A" stop-opacity="0.07"/>
+    <radialGradient id="city-glow-y" cx="68%" cy="78%" r="28%">
+      <stop offset="0%" stop-color="#FCEE0A" stop-opacity="0.095"/>
       <stop offset="100%" stop-color="#FCEE0A" stop-opacity="0"/>
     </radialGradient>
 
@@ -64,7 +64,7 @@
     <!-- Subtle fading grid + layered Night City skyline -->
     <g mask="url(#sky-mask)">
       <rect x="380" y="0" width="480" height="168" fill="url(#micro-grid)"/>
-      <g fill="#192330" fill-opacity="0.88">
+      <g fill="#223042" fill-opacity="0.92">
         
   <!-- Far megastructure haze -->
   <path d="M 430,168 L 430,118 L 448,118 L 448,104 L 466,104 L 466,168 Z
@@ -79,7 +79,7 @@
            M 838,168 L 838,108 L 860,108 L 860,168 Z"/>
 
       </g>
-      <g fill="#0f1620" fill-opacity="0.96">
+      <g fill="#131c28" fill-opacity="0.96">
         
   <!-- Mid brutalist towers (Arasaka / Corpo Plaza inspired silhouettes) -->
   <path d="M 498,168 L 498,112 L 520,112 L 520,168 Z
@@ -100,10 +100,16 @@
       </g>
 
       <!-- Minimal calm distant lights (NO noisy neon spam) -->
-      <!-- Aviation beacons -->
-      <circle cx="615.7" cy="45.5" r="1.4" fill="#FF003C" fill-opacity="0.9"/>
-      <circle cx="720.7" cy="38.5" r="1.5" fill="#FF003C" fill-opacity="0.9"/>
-      <circle cx="812.6" cy="37.5" r="1.2" fill="#FF003C" fill-opacity="0.75"/>
+      <!-- Aviation beacons (subtle staggered pulse like real midnight towers) -->
+      <circle cx="615.7" cy="45.5" r="1.4" fill="#FF003C" fill-opacity="0.9">
+        <animate attributeName="opacity" values="0.95;0.2;0.95" dur="3.6s" repeatCount="indefinite" begin="0s"/>
+      </circle>
+      <circle cx="720.7" cy="38.5" r="1.5" fill="#FF003C" fill-opacity="0.9">
+        <animate attributeName="opacity" values="0.95;0.18;0.95" dur="4.2s" repeatCount="indefinite" begin="1.4s"/>
+      </circle>
+      <circle cx="812.6" cy="37.5" r="1.2" fill="#FF003C" fill-opacity="0.75">
+        <animate attributeName="opacity" values="0.85;0.15;0.85" dur="3.1s" repeatCount="indefinite" begin="0.7s"/>
+      </circle>
 
       <!-- Quiet horizontal tower strips / lit floors -->
       <rect x="602" y="72" width="16" height="1.4" fill="#00F0FF" fill-opacity="0.55"/>
